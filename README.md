@@ -5,7 +5,7 @@
 I build **secure backend systems in Python and Java**, with a focus on AI integration and defensive engineering.
 Multiple hackathon & CTF winner, Google × UMA Cyber Bootcamp alumnus, and currently **open to backend, cybersecurity and AI internships or graduate roles, available from July 2027**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-juan-allitt-l%C3%B3pez-1aa5a4342/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardoallitt/)
 [![Email](https://img.shields.io/badge/Email-ricardoallitt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardoallitt@gmail.com)
 ![Location](https://img.shields.io/badge/Based_in-Málaga,_Spain-555?style=for-the-badge)
 ![Availability](https://img.shields.io/badge/Available-July_2027-2EA44F?style=for-the-badge)
@@ -79,4 +79,4 @@ A system that combines artificial intelligence with video technologies.
 I'm happy to talk about internships, graduate roles or interesting projects. **Available to start from July 2027.**
 
 - **Email:** [ricardoallitt@gmail.com](mailto:ricardoallitt@gmail.com)
-- **LinkedIn:** [Ricardo Juan Allitt López](https://www.linkedin.com/in/ricardo-juan-allitt-l%C3%B3pez-1aa5a4342/)
+- **LinkedIn:** [linkedin.com/in/ricardoallitt](https://www.linkedin.com/in/ricardoallitt/)
