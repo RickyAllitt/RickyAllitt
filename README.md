@@ -14,12 +14,12 @@ Multiple hackathon & CTF winner, Google × UMA Cyber Bootcamp alumnus, and curre
 
 ## Highlights
 
-| | |
+| Achievement | Details |
 |---|---|
-| **1st Place, Cátedra Fintech Hackathon** | Built an event-driven crypto algorithmic trading & backtesting framework in Python, fully containerized with Docker. |
+| **1st Place, Cátedra Fintech Hackathon** | Built an event-driven crypto algorithmic trading & backtesting framework in Python, fully containerized with Docker. [Code](https://github.com/RickyAllitt/Hackathon-crypto-2026) |
 | **1st Place, Marbellup Open Talent** | Built an AI-powered coaching app that analyzes how staff handle difficult customer situations and gives gamified feedback on strengths and areas to improve. |
 | **1st Place, init.g(malaga) CTF, Google Safety Engineering Center** | Finished 1st on the capture-the-flag leaderboard, the first to reach the maximum 1000 points, at Google's cybersecurity and AI-for-security event (certificate of completion, Nov 2026). |
-| **3rd Place, INCIBE Flash Session 9 Hackathon** | Delivered a privacy-first web app for medical image classification with a deep learning model, served over HTTPS. |
+| **3rd Place, INCIBE Flash Session 9 Hackathon** | Delivered a privacy-first web app for medical image classification with a deep learning model, served over HTTPS. [Code](https://github.com/RickyAllitt/Flash-Session-9) |
 | **Cyber Bootcamp Málaga (Google × UMA)** | Selected for the advanced module of an intensive cybersecurity programme run by UMA, NICS Lab and Google (50 places nationwide). |
 | **DevSecOps workshop instructor** | As part of the Cyber Bootcamp Málaga give-back programme, designed and delivered a hands-on container security & DFIR lab for cybersecurity students at CPIFP Alan Turing, with live scoring and a public leaderboard. |
 
