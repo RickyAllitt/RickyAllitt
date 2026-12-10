@@ -12,22 +12,22 @@ Multiple hackathon & CTF winner, Google × UMA Cyber Bootcamp alumnus, and curre
 
 ---
 
-## 🏆 Highlights
+## Highlights
 
 | | |
 |---|---|
-| 🥇 **1st Place — Cátedra Fintech Hackathon** | Built an event-driven crypto algorithmic trading & backtesting framework in Python, fully containerized with Docker. |
-| 🥇 **1st Place — Marbellup Open Talent** | Built an AI-powered coaching app that analyzes how staff handle difficult customer situations and gives gamified feedback on strengths and areas to improve. |
-| 🥉 **3rd Place — INCIBE Flash Session 9 Hackathon** | Delivered a privacy-first web app for medical image classification with a deep learning model, served over HTTPS. |
-| 🛡️ **Cyber Bootcamp Málaga (Google × UMA)** | Selected for the advanced module of an intensive cybersecurity programme run by UMA, NICS Lab and Google (50 places nationwide). |
-| 🥇 **1st Place — init.g(malaga) CTF, Google Safety Engineering Center** | Finished 1st on the capture-the-flag leaderboard, the first to reach the maximum 1000 points, at Google's cybersecurity and AI-for-security event (certificate of completion, Nov 2026). |
-| 🎓 **DevSecOps workshop instructor** | As part of the Cyber Bootcamp Málaga give-back programme, designed and delivered a hands-on container security & DFIR lab for cybersecurity students at CPIFP Alan Turing, with live scoring and a public leaderboard. |
+| **1st Place, Cátedra Fintech Hackathon** | Built an event-driven crypto algorithmic trading & backtesting framework in Python, fully containerized with Docker. |
+| **1st Place, Marbellup Open Talent** | Built an AI-powered coaching app that analyzes how staff handle difficult customer situations and gives gamified feedback on strengths and areas to improve. |
+| **1st Place, init.g(malaga) CTF, Google Safety Engineering Center** | Finished 1st on the capture-the-flag leaderboard, the first to reach the maximum 1000 points, at Google's cybersecurity and AI-for-security event (certificate of completion, Nov 2026). |
+| **3rd Place, INCIBE Flash Session 9 Hackathon** | Delivered a privacy-first web app for medical image classification with a deep learning model, served over HTTPS. |
+| **Cyber Bootcamp Málaga (Google × UMA)** | Selected for the advanced module of an intensive cybersecurity programme run by UMA, NICS Lab and Google (50 places nationwide). |
+| **DevSecOps workshop instructor** | As part of the Cyber Bootcamp Málaga give-back programme, designed and delivered a hands-on container security & DFIR lab for cybersecurity students at CPIFP Alan Turing, with live scoring and a public leaderboard. |
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### [Shadow_OS](https://github.com/RickyAllitt/Shadow_OS) — Gamified productivity platform
+### [Shadow_OS](https://github.com/RickyAllitt/Shadow_OS) · Gamified productivity platform
 Full-stack Flask application that turns real-life tasks into an RPG progression system.
 - **AI integration:** Google Gemini breaks down tasks and reviews difficulty ranks, with hardened prompts to resist prompt injection.
 - **Security:** CSRF protection (Flask-WTF), session management (Flask-Login), PBKDF2 password hashing, parameterized queries.
@@ -35,22 +35,22 @@ Full-stack Flask application that turns real-life tasks into an RPG progression 
 
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `Gemini API` `Gunicorn`
 
-### [Taller-Alan-Turing](https://github.com/RickyAllitt/Taller-Alan-Turing) — DevSecOps & Container DFIR lab · [Live leaderboard](https://rickyallitt.github.io/Taller-Alan-Turing)
+### [Taller-Alan-Turing](https://github.com/RickyAllitt/Taller-Alan-Turing) · DevSecOps & Container DFIR lab · [Live leaderboard](https://rickyallitt.github.io/Taller-Alan-Turing)
 Designed and delivered to students as part of the Cyber Bootcamp Málaga (Google × UMA) give-back programme: a 75-minute interactive Killercoda scenario covering supply-chain attacks (poisoned CI/CD pipelines), Docker socket container escapes, forensic triage with YARA, and hardening against the CIS Docker Benchmark.
 - Automated challenge verification, an in-terminal hint system with point penalties, and real-time telemetry to Firebase.
 - Live leaderboard on GitHub Pages using Server-Sent Events.
 
 `Docker` `Bash` `YARA` `Firebase` `JavaScript` `CI/CD security`
 
-### [NeetCode](https://github.com/RickyAllitt/NeetCode) — Daily data structures & algorithms practice
+### [NeetCode](https://github.com/RickyAllitt/NeetCode) · Daily data structures & algorithms practice
 Working through the NeetCode 150 every day in Python and Java, with attention to time and space complexity.
 
-### 🎓 Graduation project (in progress)
+### Graduation project (in progress)
 A system that combines artificial intelligence with video technologies.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -74,9 +74,9 @@ A system that combines artificial intelligence with video technologies.
 
 ---
 
-## 📬 Get in touch
+## Get in touch
 
 I'm happy to talk about internships, graduate roles or interesting projects. **Available to start from July 2027.**
 
-- 📧 **Email:** [ricardoallitt@gmail.com](mailto:ricardoallitt@gmail.com)
-- 💼 **LinkedIn:** [Ricardo Juan Allitt López](https://www.linkedin.com/in/ricardo-juan-allitt-l%C3%B3pez-1aa5a4342/)
+- **Email:** [ricardoallitt@gmail.com](mailto:ricardoallitt@gmail.com)
+- **LinkedIn:** [Ricardo Juan Allitt López](https://www.linkedin.com/in/ricardo-juan-allitt-l%C3%B3pez-1aa5a4342/)
