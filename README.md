@@ -3,7 +3,7 @@
 ### Backend & Security Engineer · Final-year Computer Engineering student @ Universidad de Málaga
 
 I build **secure backend systems in Python and Java**, with a focus on AI integration and defensive engineering.
-Hackathon winner, Google × UMA Cyber Bootcamp alumnus, and currently **open to backend, cybersecurity and AI internships or graduate roles, available from July 2027**.
+Multiple hackathon & CTF winner, Google × UMA Cyber Bootcamp alumnus, and currently **open to backend, cybersecurity and AI internships or graduate roles, available from July 2027**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-juan-allitt-l%C3%B3pez-1aa5a4342/)
 [![Email](https://img.shields.io/badge/Email-ricardoallitt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardoallitt@gmail.com)
@@ -17,9 +17,11 @@ Hackathon winner, Google × UMA Cyber Bootcamp alumnus, and currently **open to 
 | | |
 |---|---|
 | 🥇 **1st Place — Cátedra Fintech Hackathon** | Built an event-driven crypto algorithmic trading & backtesting framework in Python, fully containerized with Docker. |
+| 🥇 **1st Place — Marbellup Open Talent** | Built an AI-powered coaching app that analyzes how staff handle difficult customer situations and gives gamified feedback on strengths and areas to improve. |
 | 🥉 **3rd Place — INCIBE Flash Session 9 Hackathon** | Delivered a privacy-first web app for medical image classification with a deep learning model, served over HTTPS. |
-| 🛡️ **Cyber Bootcamp Málaga (Google × UMA)** | Selected for an intensive advanced cybersecurity programme. |
-| 🎓 **DevSecOps workshop author** | Designed and delivered a hands-on container security & DFIR lab for cybersecurity students at CPIFP Alan Turing, with live scoring and a public leaderboard. |
+| 🛡️ **Cyber Bootcamp Málaga (Google × UMA)** | Selected for the advanced module of an intensive cybersecurity programme run by UMA, NICS Lab and Google (50 places nationwide). |
+| 🥇 **1st Place — init.g(malaga) CTF, Google Safety Engineering Center** | Finished 1st on the capture-the-flag leaderboard, the first to reach the maximum 1000 points, at Google's cybersecurity and AI-for-security event (certificate of completion, Nov 2026). |
+| 🎓 **DevSecOps workshop instructor** | As part of the Cyber Bootcamp Málaga give-back programme, designed and delivered a hands-on container security & DFIR lab for cybersecurity students at CPIFP Alan Turing, with live scoring and a public leaderboard. |
 
 ---
 
@@ -34,7 +36,7 @@ Full-stack Flask application that turns real-life tasks into an RPG progression 
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `Gemini API` `Gunicorn`
 
 ### [Taller-Alan-Turing](https://github.com/RickyAllitt/Taller-Alan-Turing) — DevSecOps & Container DFIR lab · [Live leaderboard](https://rickyallitt.github.io/Taller-Alan-Turing)
-Designed and delivered to students: a 75-minute interactive Killercoda scenario covering supply-chain attacks (poisoned CI/CD pipelines), Docker socket container escapes, forensic triage with YARA, and hardening against the CIS Docker Benchmark.
+Designed and delivered to students as part of the Cyber Bootcamp Málaga (Google × UMA) give-back programme: a 75-minute interactive Killercoda scenario covering supply-chain attacks (poisoned CI/CD pipelines), Docker socket container escapes, forensic triage with YARA, and hardening against the CIS Docker Benchmark.
 - Automated challenge verification, an in-terminal hint system with point penalties, and real-time telemetry to Firebase.
 - Live leaderboard on GitHub Pages using Server-Sent Events.
 
